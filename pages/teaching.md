@@ -26,7 +26,7 @@ I have supervised eight postgraduate students (as the capstone project superviso
 1. Research students 
  - [Zihan Zhang](https://www.cityu.edu.hk/com/Profile2.aspx?u=zzhang3767) (principal supervision, Ph.D., Expected 2030) *in-progress* 
  - [Jieying Han](https://scholars.cityu.edu.hk/en/persons/jieyinhan2) (principal supervision, Ph.D., Expected 2029) *ABD* 
- - [Siyu Zhang](https://www.cityu.edu.hk/com/Profile2.aspx?u=szhang886) [Personal website](https://apricotlanno.github.io/siyu-zhang/index.html) (principal supervision, Ph.D., Expected 2028) *ABD* 
+ - [Siyu Zhang](https://www.cityu.edu.hk/com/Profile2.aspx?u=szhang886) ([Personal website](https://apricotlanno.github.io/siyu-zhang/index.html)) (principal supervision, Ph.D., Expected 2028) *ABD* 
  - [Jingyi Pu](https://www.cityu.edu.hk/com/Profile2.aspx?u=jingyipu2) (principal supervision, Ph.D., 2020 - 26) *Graduated*
  - [Tianlun Zhou](https://www.comm.hkbu.edu.hk/comd-www/lib/pdf/PhD/ZHOU_Tianlun.pdf) (principal supervision, Ph.D., 2022 - ) *ABD* 
  - [Ruifeng Qie](https://cmc.szu.edu.cn/szdw/zljs_js/2.htm) (principal supervision, Ph.D., 2020 - 25) *Graduated*, Assistant Professor at Shenzhen University, China.  
