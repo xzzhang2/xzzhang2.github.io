@@ -20,8 +20,9 @@ I currently serve on the Editorial Boards of five journals in media and communic
 
 I am a media and technology columnist for *Radio Television Hong Kong* (RTHK), *Hong Kong Economic Journal*, and [*FTChinese*](https://www.ftchinese.com/column/007000115) (the Chinese edition of the *Financial Times (UK)*). 
 
-I obtained Ph.D. in Media and Communication (2013) and an M.A. *with Distinction* in Communication and New Media (2009) from the [Department of Media and Communication](http://www6.cityu.edu.hk/com/) at [City University of Hong Kong](www.cityu.edu.hk). I was a Visiting Scholar at the Department of Communication at [University of California, Davis](https://www.ucdavis.edu/) in 2022. 
+I obtained Ph.D. in Media and Communication (2013) and an M.A. *with Distinction* in Communication and New Media (2009) from the [Department of Media and Communication](http://www6.cityu.edu.hk/com/) at [City University of Hong Kong](www.cityu.edu.hk). I was an academic visitor in the Department of Communication at [University of California, Davis](https://www.ucdavis.edu/) in 2022. 
 
-(updated: Oct 2026) 
+
+(updated: Nov 2026) 
 
 

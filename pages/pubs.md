@@ -24,7 +24,7 @@ description: Xinzhi Zhang's publications
 
 1. Pu, J.\# & **Zhang, X.**\* (in press). When does multimodal news matter? Evidence from a systematic review and meta-analysis. *Communication Research*. [Top 5% (7th/first 200) in Scopus - Communication. Sage Publications Ltd.] 
 
-2. Zhou, Y.-Q., Zhang, M.\#, Pu, J.\#, & **Zhang, X.**\* (in press). Calibrating information and affect across a prolonged public health crisis: A local health commission’s social media curation of government-citizen interactions. *Journal of Health Communication*. [Routledge Journals, Taylor & Francis Ltd.] 
+2. Zhou, Y.-Q., Zhang, M.\#, Pu, J.\#, & **Zhang, X.**\* (2026). [Calibrating information and affect across a prolonged public health crisis: A local health commission’s social media curation of government-citizen interactions](https://doi.org/10.1080/10810730.2026.2755323). *Journal of Health Communication*. [Routledge Journals, Taylor & Francis Ltd.] 
 
 3. Wei, R., Guo, J., **Zhang, X.**, & Lo, V.-H. (2026). [Hostile media and friendly chambers: Social media polarization and the 2024 U.S. campus protests](https://doi.org/10.1080/08838151.2026.2642912). *Journal of Broadcasting and Electronic Media*. [Routledge Journals, Taylor & Francis Ltd.]
 
@@ -247,7 +247,7 @@ description: Xinzhi Zhang's publications
 23. **Zhang, X.** (2011, August). Twenty years of internet and civic engagement: A review beyond hypes and hopes. Paper presented at the Annual Convention of Association for Education in Journalism and Mass Communication (**AEJMC**). St. Louis, the U.S., 9-13 August 2011.
 
 
-(updated: October 2026) 
+(updated: Nov 2026) 
 
 
 --

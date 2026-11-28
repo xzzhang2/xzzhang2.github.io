@@ -23,6 +23,8 @@ My perspectives on AI-powered media innovation and information integrity have be
 
 ### <a name="talks"></a>1. invited plenary speaker at public research seminars  
 
+- Nov 2026. Invited speaker. *Re-engineered engagement: AI-synthesized news and the (un)making of epistemic integrity.* Peking University HSBC Business School. Shenzhen, China.  
+
 - Jun 2026. Invited speaker. *Why governments are losing the social media disinformation war*. School of Public Health, the University of Hong Kong (HKU). Hong Kong SAR. 
 
 - Dec 2025. Invited speaker. *The future of journalism in the Generative AI era*. Peking University HSBC Business School. Shenzhen, China.  
@@ -31,7 +33,7 @@ My perspectives on AI-powered media innovation and information integrity have be
 
 - May 2025. Invited keynote speaker. *Human-AI collaboration for news production and global governance. The First International Workshop on Human-AI Communication, Psychology, and Social Change*. Shenzhen University. Shenzhen, China. 
 
-- Mar 2025. Invited plenary speaker, *How Generative AI (GenAI) Empowers News Fact-Checking: Challenges and Transformations for Editorial Decision-Makers*. The “Editors-in-Chief Lecture Series”, the Hong Kong Headquarters of Phoenix TV, Hong Kong SAR. 
+- Mar 2025. Invited plenary speaker, *How generative AI (GenAI) empowers news fact-checking: Challenges and transformations for editorial decision-makers*. The “Editors-in-Chief Lecture Series”, the Hong Kong Headquarters of Phoenix TV, Hong Kong SAR. 
 
 - Nov 2024. Invited plenary speaker, *The Hype vs. Reality of Generative AI in Newsrooms: Navigating Ethical Pitfalls and Implementation Challenges*. The International Symposium on AI and Journalism, the Korea Advanced Institute of Science and Technology (KAIST), Seoul, South Korea. 
 
@@ -112,7 +114,7 @@ My perspectives on AI-powered media innovation and information integrity have be
 12.	**Zhang, X**. (2009). The media coverage of “Green Dam” software incident in mainland China. Media Digest [Hong Kong: Radio Television Hong Kong], 2009(7), 4-5. Full text: http://rthk.hk/mediadigest/20090715_76_122313.html. [張昕之 (2009)。〈中國內地「綠壩」軟體風波始末：從官方到民眾—七大主角的網路媒介話語博弈〉。 香港電台《傳媒透視》，2009年第7期，頁4-5]
 
 
-(updated: August 2026) 
+(updated: Nov 2026) 
 
 --
 

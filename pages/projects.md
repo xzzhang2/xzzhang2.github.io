@@ -62,7 +62,7 @@ description: Xinzhi Zhang's research projects, show cases, and grants record
  8. Sep 2009 - Aug 2013. University Grants Council (UGC) Scholarship, Hong Kong.
 
 
-(updated: October 2026) 
+(updated: Oct 2026) 
 
 
 --
