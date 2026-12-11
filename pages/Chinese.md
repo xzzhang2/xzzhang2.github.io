@@ -1,6 +1,6 @@
 ---
 layout: page
-title: 中文_Chinese
+title: 中
 description: Xinzhi Zhang's Chinese biography 
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: page
-title: PhD_positions
+title: education
 description: Xinzhi Zhang's teaching and research supervision (PhD positions)
 ---
 
